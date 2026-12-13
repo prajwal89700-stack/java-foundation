@@ -22,7 +22,6 @@ public class ColdDrill3 {
             }
                 r--;
                 boats++;
-
         }
         return boats;
     }
