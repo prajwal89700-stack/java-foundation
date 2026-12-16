@@ -20,4 +20,3 @@ public class MapRevision {
             return map;
         }
     }
-
